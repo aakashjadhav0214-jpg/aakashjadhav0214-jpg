@@ -154,24 +154,16 @@ A member of the college DevOps club, taking part in technical and collaborative 
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=aakashjadhav0214-jpg&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
+
 <img height="180" src="https://streak-stats.demolab.com?user=aakashjadhav0214-jpg&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aakashjadhav0214-jpg&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+
 
 </div>
 
 ---
 
-## GitHub Trophies
 
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=aakashjadhav0214-jpg&theme=discord&no-frame=true&column=4&margin-w=10" alt="GitHub trophies"/>
-
-</div>
-
----
 
 ## Contribution Activity
 
